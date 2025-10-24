@@ -1,0 +1,63 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Đắc Nhân Tâm",
+      "price": 89000,
+      "desc": "Cuốn sách kinh điển về nghệ thuật giao tiếp và ứng xử trong cuộc sống. Một tác phẩm bất hủ của Dale Carnegie giúp bạn thành công trong công việc và cuộc sống.",
+      "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400",
+      "category": "Kỹ năng sống",
+      "author": "Dale Carnegie"
+    },
+    {
+      "id": 2,
+      "name": "Nhà Giả Kim",
+      "price": 79000,
+      "desc": "Tác phẩm nổi tiếng của Paulo Coelho kể về hành trình tìm kiếm kho báu và ý nghĩa cuộc sống. Một câu chuyện đầy cảm hứng về sự kiên trì và theo đuổi ước mơ.",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400",
+      "category": "Văn học",
+      "author": "Paulo Coelho"
+    },
+    {
+      "id": 3,
+      "name": "Sapiens - Lược Sử Loài Người",
+      "price": 159000,
+      "desc": "Cuốn sách của Yuval Noah Harari dẫn dắt người đọc qua lịch sử tiến hóa của loài người từ thời kỳ đồ đá đến thời đại hiện đại. Một tác phẩm sâu sắc và đầy tính tư duy.",
+      "image": "https://images.unsplash.com/photo-1524578271613-d550eacf6090?w=400",
+      "category": "Lịch sử",
+      "author": "Yuval Noah Harari"
+    },
+    {
+      "id": 4,
+      "name": "Tuổi Trẻ Đáng Giá Bao Nhiêu",
+      "price": 65000,
+      "desc": "Cuốn sách truyền cảm hứng cho thế hệ trẻ về việc sống có ý nghĩa, phát triển bản thân và tìm kiếm giá trị đích thực trong cuộc sống.",
+      "image": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400",
+      "category": "Kỹ năng sống",
+      "author": "Rosie Nguyễn"
+    },
+    {
+      "id": 5,
+      "name": "Atomic Habits",
+      "price": 125000,
+      "desc": "Hướng dẫn chi tiết về cách xây dựng thói quen tốt, phá vỡ thói quen xấu và thành thạo những hành vi nhỏ dẫn đến kết quả lớn trong cuộc sống.",
+      "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400",
+      "category": "Kỹ năng sống",
+      "author": "James Clear"
+    },
+    {
+      "id": 6,
+      "name": "Thinking, Fast and Slow",
+      "price": 145000,
+      "desc": "Khám phá hai hệ thống tư duy của con người: tư duy nhanh (trực giác) và tư duy chậm (logic). Tác phẩm kinh điển về tâm lý học và ra quyết định.",
+      "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=400",
+      "category": "Tâm lý học",
+      "author": "Daniel Kahneman"
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdate": "2025-10-24",
+    "totalProducts": 6
+  }
+}

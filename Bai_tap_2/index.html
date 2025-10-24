@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa hàng Sách ABC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>📚 Cửa hàng Sách ABC</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#products">Sản phẩm</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+                <li><a href="#">Về chúng tôi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Giới thiệu -->
+        <section class="intro">
+            <h2>Chào mừng đến với Cửa hàng Sách ABC</h2>
+            <p>Nơi cung cấp những cuốn sách hay nhất, phong phú về thể loại và chất lượng. Chúng tôi tự hào mang đến cho bạn những tác phẩm văn học kinh điển, sách khoa học, và nhiều đầu sách hấp dẫn khác với giá cả hợp lý nhất.</p>
+        </section>
+
+        <!-- Danh sách sản phẩm -->
+        <section class="products" id="products">
+            <h2>Sản phẩm nổi bật</h2>
+            <div id="product-list">
+                <!-- Sản phẩm 1 -->
+                <article class="product-item">
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400" alt="Sách Đắc Nhân Tâm">
+                    <h3>Đắc Nhân Tâm</h3>
+                    <p>Cuốn sách kinh điển về nghệ thuật giao tiếp và ứng xử trong cuộc sống. Một tác phẩm bất hủ của Dale Carnegie giúp bạn thành công trong công việc và cuộc sống.</p>
+                    <p class="price">89.000 VNĐ</p>
+                </article>
+
+                <!-- Sản phẩm 2 -->
+                <article class="product-item">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400" alt="Sách Nhà Giả Kim">
+                    <h3>Nhà Giả Kim</h3>
+                    <p>Tác phẩm nổi tiếng của Paulo Coelho kể về hành trình tìm kiếm kho báu và ý nghĩa cuộc sống. Một câu chuyện đầy cảm hứng về sự kiên trì và theo đuổi ước mơ.</p>
+                    <p class="price">79.000 VNĐ</p>
+                </article>
+
+                <!-- Sản phẩm 3 -->
+                <article class="product-item">
+                    <img src="https://images.unsplash.com/photo-1524578271613-d550eacf6090?w=400" alt="Sách Sapiens">
+                    <h3>Sapiens - Lược Sử Loài Người</h3>
+                    <p>Cuốn sách của Yuval Noah Harari dẫn dắt người đọc qua lịch sử tiến hóa của loài người từ thời kỳ đồ đá đến thời đại hiện đại. Một tác phẩm sâu sắc và đầy tính tư duy.</p>
+                    <p class="price">159.000 VNĐ</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Form liên hệ -->
+        <section class="contact-form" id="contact">
+            <h2>Liên hệ với chúng tôi</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Họ và tên: <span style="color: red;">*</span></label>
+                    <input type="text" id="name" name="name" required placeholder="Nhập họ tên của bạn">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email: <span style="color: red;">*</span></label>
+                    <input type="email" id="email" name="email" required placeholder="example@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Nội dung: <span style="color: red;">*</span></label>
+                    <textarea id="message" name="message" required placeholder="Nhập nội dung tin nhắn của bạn..."></textarea>
+                </div>
+
+                <button type="submit">Gửi tin nhắn</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Cửa hàng Sách ABC</strong></p>
+        <p>Địa chỉ: 123 Đường Văn Học, Quận Hoàn Kiếm, Hà Nội</p>
+        <p>Điện thoại: 024 1234 5678 | Email: contact@sachabc.vn</p>
+        <p>&copy; 2025 Cửa hàng Sách ABC. Bản quyền thuộc về chúng tôi.</p>
+    </footer>
+</body>
+</html>
